@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastScheduleCheckAt": "2026-11-29T20:26:01.121Z",
+  "lastScheduleCheckAt": "2026-11-29T21:01:01.566Z",
   "lastHeartbeatAt": "2026-11-29T14:15:25.162Z",
   "matches": {
     "2399857": {
@@ -881,7 +881,7 @@
       "title": null,
       "liveFromList": false,
       "discoveredAt": "2026-11-11T08:39:09.928Z",
-      "lastSeenAt": "2026-11-29T20:21:01.028Z",
+      "lastSeenAt": "2026-11-29T20:51:01.459Z",
       "status": "over",
       "startSent": false,
       "resultSent": true,
@@ -1077,7 +1077,7 @@
       "title": null,
       "liveFromList": false,
       "discoveredAt": "2026-11-24T08:15:44.976Z",
-      "lastSeenAt": "2026-11-29T20:21:01.028Z",
+      "lastSeenAt": "2026-11-29T20:51:01.459Z",
       "status": "over",
       "startSent": false,
       "resultSent": true,
@@ -1273,7 +1273,7 @@
       "title": null,
       "liveFromList": false,
       "discoveredAt": "2026-11-24T12:56:20.792Z",
-      "lastSeenAt": "2026-11-29T20:21:01.028Z",
+      "lastSeenAt": "2026-11-29T20:51:01.459Z",
       "status": "over",
       "startSent": false,
       "resultSent": true,
@@ -1469,7 +1469,7 @@
       "title": null,
       "liveFromList": false,
       "discoveredAt": "2026-11-25T13:24:13.523Z",
-      "lastSeenAt": "2026-11-29T20:21:01.028Z",
+      "lastSeenAt": "2026-11-29T20:51:01.459Z",
       "status": "over",
       "startSent": false,
       "resultSent": true,
@@ -1662,13 +1662,13 @@
       "resultSentAt": "2026-11-26T08:46:20.998Z"
     }
   },
-  "lastRunGapMs": 300093,
-  "lastRunAt": "2026-11-29T20:26:01.121Z",
+  "lastRunGapMs": 300024,
+  "lastRunAt": "2026-11-29T21:01:01.566Z",
   "lastRunErrors": [],
   "lastRunStatus": "success",
-  "lastResultsCheckAt": "2026-11-29T20:21:01.028Z",
+  "lastResultsCheckAt": "2026-11-29T20:51:01.459Z",
   "lastSuccessfulReadAt": "2026-10-11T05:46:24.320Z",
   "lastPushedFingerprint": "2399857:over:0:1:1|2399994:over:0:1:1|2400411:over:0:1:1|2400415:over:0:1:1|2400500:over:0:1:1|2400564:over:0:1:1|2400567:over:0:1:1|2400574:over:0:1:1",
-  "lastPushedAt": "2026-11-29T20:26:15.992Z",
-  "lastSuccessfulRunAt": "2026-11-29T20:21:01.028Z"
+  "lastPushedAt": "2026-11-29T21:01:06.521Z",
+  "lastSuccessfulRunAt": "2026-11-29T20:56:01.542Z"
 }
