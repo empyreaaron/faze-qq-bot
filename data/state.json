@@ -1,220 +1,8 @@
 {
   "schemaVersion": 1,
-  "lastScheduleCheckAt": "2026-12-02T11:03:01.705Z",
+  "lastScheduleCheckAt": "2026-12-02T11:28:02.098Z",
   "lastHeartbeatAt": "2026-11-29T14:15:25.162Z",
   "matches": {
-    "2399857": {
-      "id": 2399857,
-      "date": 1793618809000,
-      "team1": {
-        "id": 6667,
-        "name": "FaZe"
-      },
-      "team2": {
-        "id": null,
-        "name": "FURIA"
-      },
-      "event": {
-        "name": "IEM Beijing 2026"
-      },
-      "format": {
-        "type": "bo3"
-      },
-      "title": null,
-      "liveFromList": false,
-      "discoveredAt": "2026-10-20T14:45:44.437Z",
-      "lastSeenAt": "2026-11-09T11:19:29.436Z",
-      "status": "over",
-      "startSent": false,
-      "resultSent": true,
-      "statsId": 132700,
-      "winnerTeam": {
-        "id": 8297,
-        "name": "FURIA"
-      },
-      "stage": {
-        "name": "Group A upper bracket quarter-final",
-        "label": null,
-        "isKnockout": false
-      },
-      "maps": [
-        {
-          "name": "Ancient",
-          "statsId": 243500,
-          "result": {
-            "team1TotalRounds": 11,
-            "team2TotalRounds": 13
-          }
-        },
-        {
-          "name": "Dust2",
-          "statsId": 243502,
-          "result": {
-            "team1TotalRounds": 13,
-            "team2TotalRounds": 5
-          }
-        },
-        {
-          "name": "Cache",
-          "statsId": 243504,
-          "result": {
-            "team1TotalRounds": 13,
-            "team2TotalRounds": 4
-          }
-        }
-      ],
-      "embeddedStats": {
-        "team1": {
-          "name": "FURIA"
-        },
-        "team2": {
-          "name": "FaZe"
-        },
-        "overview": {},
-        "playerStats": {
-          "team1": [
-            {
-              "player": {
-                "id": 12553,
-                "name": "yuurih"
-              },
-              "kills": 41,
-              "deaths": 30,
-              "killDeathsDifference": 11,
-              "roundSwing": 2.14,
-              "ADR": 81.1,
-              "KAST": 81.4,
-              "rating3": 1.27
-            },
-            {
-              "player": {
-                "id": 13915,
-                "name": "YEKINDAR"
-              },
-              "kills": 44,
-              "deaths": 37,
-              "killDeathsDifference": 7,
-              "roundSwing": 2.38,
-              "ADR": 81.1,
-              "KAST": 76.3,
-              "rating3": 1.23
-            },
-            {
-              "player": {
-                "id": 15631,
-                "name": "KSCERATO"
-              },
-              "kills": 46,
-              "deaths": 33,
-              "killDeathsDifference": 13,
-              "roundSwing": 1.52,
-              "ADR": 78.5,
-              "KAST": 83.1,
-              "rating3": 1.2
-            },
-            {
-              "player": {
-                "id": 24144,
-                "name": "molodoy"
-              },
-              "kills": 44,
-              "deaths": 32,
-              "killDeathsDifference": 12,
-              "roundSwing": 1.92,
-              "ADR": 76.7,
-              "KAST": 76.3,
-              "rating3": 1.14
-            },
-            {
-              "player": {
-                "id": 2023,
-                "name": "FalleN"
-              },
-              "kills": 39,
-              "deaths": 35,
-              "killDeathsDifference": 4,
-              "roundSwing": -0.81,
-              "ADR": 68.1,
-              "KAST": 78,
-              "rating3": 1.04
-            }
-          ],
-          "team2": [
-            {
-              "player": {
-                "id": 10394,
-                "name": "Twistzz"
-              },
-              "kills": 31,
-              "deaths": 42,
-              "killDeathsDifference": -11,
-              "roundSwing": -0.31,
-              "ADR": 74,
-              "KAST": 59.3,
-              "rating3": 0.99
-            },
-            {
-              "player": {
-                "id": 22383,
-                "name": "jcobbb"
-              },
-              "kills": 41,
-              "deaths": 44,
-              "killDeathsDifference": -3,
-              "roundSwing": -1.33,
-              "ADR": 68.6,
-              "KAST": 69.5,
-              "rating3": 0.97
-            },
-            {
-              "player": {
-                "id": 9960,
-                "name": "frozen"
-              },
-              "kills": 33,
-              "deaths": 41,
-              "killDeathsDifference": -8,
-              "roundSwing": -0.98,
-              "ADR": 63.1,
-              "KAST": 78,
-              "rating3": 0.96
-            },
-            {
-              "player": {
-                "id": 22866,
-                "name": "JBOEN"
-              },
-              "kills": 34,
-              "deaths": 43,
-              "killDeathsDifference": -9,
-              "roundSwing": -0.45,
-              "ADR": 59.6,
-              "KAST": 64.4,
-              "rating3": 0.88
-            },
-            {
-              "player": {
-                "id": 21972,
-                "name": "Neityu"
-              },
-              "kills": 26,
-              "deaths": 45,
-              "killDeathsDifference": -19,
-              "roundSwing": -4.11,
-              "ADR": 58.7,
-              "KAST": 64.4,
-              "rating3": 0.71
-            }
-          ]
-        }
-      },
-      "lastCheckedAt": "2026-11-02T11:29:46.591Z",
-      "lastError": null,
-      "prematchSent": true,
-      "prematchSentAt": "2026-11-02T08:44:13.402Z",
-      "overSince": "2026-11-02T11:29:46.591Z",
-      "resultSentAt": "2026-11-02T11:29:46.591Z"
-    },
     "2399994": {
       "id": 2399994,
       "date": 1793699718000,
@@ -1469,7 +1257,7 @@
       "title": null,
       "liveFromList": false,
       "discoveredAt": "2026-11-25T13:24:13.523Z",
-      "lastSeenAt": "2026-12-02T10:58:01.679Z",
+      "lastSeenAt": "2026-12-02T11:28:02.098Z",
       "status": "over",
       "startSent": false,
       "resultSent": true,
@@ -1662,13 +1450,13 @@
       "resultSentAt": "2026-11-26T08:46:20.998Z"
     }
   },
-  "lastRunGapMs": 300026,
-  "lastRunAt": "2026-12-02T11:03:01.705Z",
+  "lastRunGapMs": 300100,
+  "lastRunAt": "2026-12-02T11:28:02.098Z",
   "lastRunErrors": [],
   "lastRunStatus": "success",
-  "lastResultsCheckAt": "2026-12-02T10:58:01.679Z",
+  "lastResultsCheckAt": "2026-12-02T11:28:02.098Z",
   "lastSuccessfulReadAt": "2026-10-11T05:46:24.320Z",
-  "lastPushedFingerprint": "2399857:over:0:1:1|2399994:over:0:1:1|2400411:over:0:1:1|2400415:over:0:1:1|2400500:over:0:1:1|2400564:over:0:1:1|2400567:over:0:1:1|2400574:over:0:1:1",
-  "lastPushedAt": "2026-12-02T11:03:07.376Z",
-  "lastSuccessfulRunAt": "2026-12-02T10:58:01.679Z"
+  "lastPushedFingerprint": "2399994:over:0:1:1|2400411:over:0:1:1|2400415:over:0:1:1|2400500:over:0:1:1|2400564:over:0:1:1|2400567:over:0:1:1|2400574:over:0:1:1",
+  "lastPushedAt": "2026-12-02T11:28:12.775Z",
+  "lastSuccessfulRunAt": "2026-12-02T11:28:02.098Z"
 }
