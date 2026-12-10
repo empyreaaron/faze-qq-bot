@@ -1238,13 +1238,13 @@
       "resultSentAt": "2026-11-26T08:46:20.998Z"
     }
   },
-  "lastRunGapMs": 300104,
-  "lastRunAt": "2026-12-10T15:35:01.092Z",
+  "lastRunGapMs": 300040,
+  "lastRunAt": "2026-12-10T16:05:52.933Z",
   "lastRunErrors": [],
-  "lastRunStatus": "success",
+  "lastRunStatus": "failed",
   "lastResultsCheckAt": "2026-12-10T15:15:00.697Z",
   "lastSuccessfulReadAt": "2026-10-11T05:46:24.320Z",
   "lastPushedFingerprint": "2400411:over:0:1:1|2400415:over:0:1:1|2400500:over:0:1:1|2400564:over:0:1:1|2400567:over:0:1:1|2400574:over:0:1:1",
-  "lastPushedAt": "2026-12-10T15:35:05.423Z",
+  "lastPushedAt": "2026-12-10T16:05:54.562Z",
   "lastSuccessfulRunAt": "2026-12-10T15:30:00.988Z"
 }
