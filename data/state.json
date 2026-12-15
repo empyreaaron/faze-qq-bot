@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastScheduleCheckAt": "2026-12-15T21:47:55.066Z",
+  "lastScheduleCheckAt": "2026-12-15T22:17:55.629Z",
   "lastHeartbeatAt": "2026-11-29T14:15:25.162Z",
   "matches": {
     "2400500": {
@@ -804,13 +804,13 @@
       "resultSentAt": "2026-11-26T08:46:20.998Z"
     }
   },
-  "lastRunGapMs": 300100,
-  "lastRunAt": "2026-12-15T21:47:55.066Z",
+  "lastRunGapMs": 300093,
+  "lastRunAt": "2026-12-15T22:17:55.629Z",
   "lastRunErrors": [],
   "lastRunStatus": "success",
-  "lastResultsCheckAt": "2026-12-15T21:37:54.879Z",
+  "lastResultsCheckAt": "2026-12-15T22:07:55.435Z",
   "lastSuccessfulReadAt": "2026-10-11T05:46:24.320Z",
   "lastPushedFingerprint": "2400500:over:0:1:1|2400564:over:0:1:1|2400567:over:0:1:1|2400574:over:0:1:1",
-  "lastPushedAt": "2026-12-15T21:47:59.974Z",
-  "lastSuccessfulRunAt": "2026-12-15T21:42:54.966Z"
+  "lastPushedAt": "2026-12-15T22:18:10.422Z",
+  "lastSuccessfulRunAt": "2026-12-15T22:12:55.536Z"
 }
