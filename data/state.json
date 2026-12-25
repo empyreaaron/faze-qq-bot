@@ -1,204 +1,8 @@
 {
   "schemaVersion": 1,
-  "lastScheduleCheckAt": "2026-12-25T08:12:58.841Z",
+  "lastScheduleCheckAt": "2026-12-25T08:17:58.906Z",
   "lastHeartbeatAt": "2026-11-29T14:15:25.162Z",
   "matches": {
-    "2400567": {
-      "id": 2400567,
-      "date": 1795594550000,
-      "team1": {
-        "id": 6667,
-        "name": "FaZe"
-      },
-      "team2": {
-        "id": null,
-        "name": "PARIVISION"
-      },
-      "event": {
-        "name": "PGL Major Singapore 2026 Stage 1"
-      },
-      "format": {
-        "type": "bo1"
-      },
-      "title": null,
-      "liveFromList": false,
-      "discoveredAt": "2026-11-24T12:56:20.792Z",
-      "lastSeenAt": "2026-12-02T07:57:58.653Z",
-      "status": "over",
-      "startSent": false,
-      "resultSent": true,
-      "statsId": null,
-      "winnerTeam": {
-        "id": 12467,
-        "name": "PARIVISION"
-      },
-      "stage": {
-        "name": "Swiss round 3 (teams with a 1-1 record)",
-        "label": null,
-        "isKnockout": false
-      },
-      "maps": [
-        {
-          "name": "Anubis",
-          "statsId": 245006,
-          "result": {
-            "team1TotalRounds": 13,
-            "team2TotalRounds": 10
-          }
-        }
-      ],
-      "embeddedStats": {
-        "team1": {
-          "name": "PARIVISION"
-        },
-        "team2": {
-          "name": "FaZe"
-        },
-        "overview": {},
-        "playerStats": {
-          "team1": [
-            {
-              "player": {
-                "id": 8528,
-                "name": "HObbit"
-              },
-              "kills": 15,
-              "deaths": 12,
-              "killDeathsDifference": 3,
-              "roundSwing": 6.14,
-              "ADR": 72.1,
-              "KAST": 65.2,
-              "rating3": 1.43
-            },
-            {
-              "player": {
-                "id": 13776,
-                "name": "Jame"
-              },
-              "kills": 18,
-              "deaths": 9,
-              "killDeathsDifference": 9,
-              "roundSwing": 4.04,
-              "ADR": 76.8,
-              "KAST": 82.6,
-              "rating3": 1.26
-            },
-            {
-              "player": {
-                "id": 22471,
-                "name": "xiELO"
-              },
-              "kills": 19,
-              "deaths": 19,
-              "killDeathsDifference": 0,
-              "roundSwing": 2.22,
-              "ADR": 88,
-              "KAST": 73.9,
-              "rating3": 1.25
-            },
-            {
-              "player": {
-                "id": 12732,
-                "name": "FL1T"
-              },
-              "kills": 8,
-              "deaths": 11,
-              "killDeathsDifference": -3,
-              "roundSwing": -0.08,
-              "ADR": 38.4,
-              "KAST": 87,
-              "rating3": 0.83
-            },
-            {
-              "player": {
-                "id": 23685,
-                "name": "zweih"
-              },
-              "kills": 8,
-              "deaths": 18,
-              "killDeathsDifference": -10,
-              "roundSwing": -4.89,
-              "ADR": 45.4,
-              "KAST": 73.9,
-              "rating3": 0.6
-            }
-          ],
-          "team2": [
-            {
-              "player": {
-                "id": 22383,
-                "name": "jcobbb"
-              },
-              "kills": 16,
-              "deaths": 16,
-              "killDeathsDifference": 0,
-              "roundSwing": 0.75,
-              "ADR": 80.1,
-              "KAST": 82.6,
-              "rating3": 1.26
-            },
-            {
-              "player": {
-                "id": 9960,
-                "name": "frozen"
-              },
-              "kills": 13,
-              "deaths": 9,
-              "killDeathsDifference": 4,
-              "roundSwing": -0.05,
-              "ADR": 52.5,
-              "KAST": 91.3,
-              "rating3": 1.1
-            },
-            {
-              "player": {
-                "id": 10394,
-                "name": "Twistzz"
-              },
-              "kills": 13,
-              "deaths": 17,
-              "killDeathsDifference": -4,
-              "roundSwing": 0.53,
-              "ADR": 62.1,
-              "KAST": 65.2,
-              "rating3": 0.92
-            },
-            {
-              "player": {
-                "id": 22866,
-                "name": "JBOEN"
-              },
-              "kills": 13,
-              "deaths": 11,
-              "killDeathsDifference": 2,
-              "roundSwing": -2.05,
-              "ADR": 45.2,
-              "KAST": 69.6,
-              "rating3": 0.87
-            },
-            {
-              "player": {
-                "id": 21972,
-                "name": "Neityu"
-              },
-              "kills": 14,
-              "deaths": 15,
-              "killDeathsDifference": -1,
-              "roundSwing": -6.61,
-              "ADR": 91.4,
-              "KAST": 69.6,
-              "rating3": 0.83
-            }
-          ]
-        }
-      },
-      "lastCheckedAt": "2026-11-25T08:18:42.311Z",
-      "lastError": null,
-      "prematchSent": true,
-      "prematchSentAt": "2026-11-25T07:03:41.087Z",
-      "overSince": "2026-11-25T08:18:42.311Z",
-      "resultSentAt": "2026-11-25T08:18:42.311Z"
-    },
     "2400574": {
       "id": 2400574,
       "date": 1795682639000,
@@ -412,13 +216,13 @@
       "resultSentAt": "2026-11-26T08:46:20.998Z"
     }
   },
-  "lastRunGapMs": 300097,
-  "lastRunAt": "2026-12-25T08:12:58.841Z",
+  "lastRunGapMs": 300065,
+  "lastRunAt": "2026-12-25T08:17:58.906Z",
   "lastRunErrors": [],
   "lastRunStatus": "success",
   "lastResultsCheckAt": "2026-12-25T07:52:58.457Z",
   "lastSuccessfulReadAt": "2026-10-11T05:46:24.320Z",
-  "lastPushedFingerprint": "2400567:over:0:1:1|2400574:over:0:1:1",
-  "lastPushedAt": "2026-12-25T08:13:02.483Z",
-  "lastSuccessfulRunAt": "2026-12-25T08:07:58.744Z"
+  "lastPushedFingerprint": "2400574:over:0:1:1",
+  "lastPushedAt": "2026-12-25T08:18:02.952Z",
+  "lastSuccessfulRunAt": "2026-12-25T08:17:58.906Z"
 }
